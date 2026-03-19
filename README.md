@@ -30,5 +30,5 @@ A FastAPI-based AI assistant that provides **real-time weather information** and
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/muhammadasim225/weather_outfit_suggestion.git
+git clone https://github.com/Muhammadasim225/weather_outfit_suggestion.git
 cd weather_outfit_suggestion
